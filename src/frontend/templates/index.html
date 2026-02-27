@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MiniRAG</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Mini RAG (Python stdlib)</h1>
+      <p>Drop stdlib docs into <code>data/raw</code> and rebuild the index.</p>
+      <label for="query">Question</label>
+      <textarea id="query" rows="4" placeholder="Ask about the Python standard library..."></textarea>
+      <div class="actions">
+        <button id="search">Search</button>
+        <button id="reindex" class="secondary">Rebuild index</button>
+      </div>
+      <div id="status" class="status"></div>
+      <ul id="results" class="results"></ul>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
